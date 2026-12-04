@@ -23,3 +23,9 @@ my_gpt_project/
    ```bash
    pip install -r requirements.txt
    ```
+
+## Example Output (TinyStories)
+
+> **Prompt:** *Once upon a time, a little robot*
+>
+> **Generated:** *Once upon a time, a little robot named Robby lived in a small house. Robby had a toy car that he loved very much. One day, Robby's toy car broke. Robby was very sad.Robby's friend, a little girl named Lily, saw Robby's broken toy car. Lily wanted to help Robby fix his toy car. They went to find some tools to fix Robby's toy car.Lily found a small screwdriver. She used the screwdriver to fix Robby's toy car. Robby was very happy to*
