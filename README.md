@@ -14,7 +14,7 @@ my_gpt_project/
 │   ├── layers.py             # Embeddings, Linear, LayerNorm, Positional Encodings
 │   ├── attention.py          # Causal Multi-Headed Attention
 │   └── transformer.py        # FeedForward, TransformerBlock, GPT
-├── generate.py               # Interactive CLI text generation script
+├── generate.py               # text generation script
 ├── requirements.txt          # Python dependencies
 └── README.md
 ```
