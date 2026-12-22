@@ -7,7 +7,7 @@ A lightweight decoder-only transformer (GPT) implemented from scratch in PyTorch
 ```text
 my_gpt_project/
 ├── checkpoints/
-│   ├── gpt500_inference.pt   # Trained model weights & config
+│   ├── gpt135_inference.pt   # Trained model weights & config
 │   └── tokenizer.json        # Trained Hugging Face tokenizer
 ├── model/
 │   ├── __init__.py
