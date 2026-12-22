@@ -32,6 +32,7 @@ my_gpt_project/
 >Assistant: 
 >Here is a simple Python function to perform a function in Python:
 
->python
+>```python
 >def find_even_numbers(numbers):
 >    return [num for num in numbers if num % 2 == 0]
+>```
