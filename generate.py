@@ -5,7 +5,7 @@ from model.transformer import GPT
 from tokenizers import Tokenizer
 
 if __name__ == "__main__":
-    CHECKPOINT_PATH = "checkpoints\\gpt500_inference.pt"
+    CHECKPOINT_PATH = "checkpoints\\gpt135_inference.pt"
     TOKENIZER_PATH = "checkpoints\\tokenizer.json"
 
     device = torch.device("cuda" if torch.cuda.is_available() else "cpu")
@@ -32,9 +32,6 @@ if __name__ == "__main__":
     print("Parameters:", sum(p.numel() for p in model.parameters()))
 
     prompt = input("\nEnter prompt: ")
-
-    sys.stdout.flush()
-    os.system("cls" if os.name == "nt" else "clear")
 
     tokens = torch.tensor(tokenizer.encode(prompt).ids,dtype=torch.long,device=device).unsqueeze(0)
     print(prompt, end="", flush=True)
