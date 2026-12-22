@@ -1,4 +1,4 @@
-# Custom PyTorch GPT 500M parameters
+# Custom PyTorch GPT 135M parameters
 
 A lightweight decoder-only transformer (GPT) implemented from scratch in PyTorch
 
@@ -26,6 +26,13 @@ my_gpt_project/
 
 ## Example Output (TinyStories)
 
-> **Prompt:** *Once upon a time, a little robot*
+>***Enter prompt:
+>Code a function in python which takes in a list of numbers and returns a list of all the even numbers in that list
 >
-> **Generated:** *Once upon a time, a little robot named Robby lived in a small house. Robby had a toy car that he loved very much. One day, Robby's toy car broke. Robby was very sad.Robby's friend, a little girl named Lily, saw Robby's broken toy car. Lily wanted to help Robby fix his toy car. They went to find some tools to fix Robby's toy car.Lily found a small screwdriver. She used the screwdriver to fix Robby's toy car. Robby was very happy*
+>Assistant: 
+>Here is a simple Python function to perform a function in Python:
+
+>```python
+>def find_even_numbers(numbers):
+>    return [num for num in numbers if num % 2 == 0]
+>```
