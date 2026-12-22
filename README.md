@@ -1,6 +1,6 @@
 # Custom PyTorch GPT 500M parameters
 
-A lightweight decoder-only transformer (GPT) implemented in scratch in PyTorch
+A lightweight decoder-only transformer (GPT) implemented from scratch in PyTorch
 
 ## Project Structure
 
