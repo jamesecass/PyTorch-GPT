@@ -24,7 +24,7 @@ my_gpt_project/
    pip install -r requirements.txt
    ```
 
-## Example Output (TinyStories)
+## Example Output (FineWeb-Edu | CodeParrot Clean)
 
 >***Enter prompt:
 >Code a function in python which takes in a list of numbers and returns a list of all the even numbers in that list
@@ -32,7 +32,6 @@ my_gpt_project/
 >Assistant: 
 >Here is a simple Python function to perform a function in Python:
 
->```python
+>python
 >def find_even_numbers(numbers):
 >    return [num for num in numbers if num % 2 == 0]
->```
